@@ -1,0 +1,19 @@
+{
+    "name": "ToneTuner",
+    "short_name": "ToneTuner",
+    "description": "A web app to analyze and understand the meaning behind your text.",
+    "version": "1.0",
+    "manifest_version": 3,
+    "icons": {
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "permissions": [
+        "storage"
+    ],
+    "action": {
+        "default_icon": "icons/icon48.png",
+        "default_title": "ToneTuner",
+        "default_popup": "index.html"
+    }
+}
